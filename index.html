@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Imperial | Enterprise Property Cloud</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <!-- Next.js/Vercel Aesthetic Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- Holographic Aurora Glow (For standard pages, handled in CSS) -->
+    <div class="aurora-bg z-n1"></div>
+
+    <!-- Floating Pill Navbar -->
+    <nav class="navbar-geist">
+        <div class="d-flex align-items-center">
+            <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                </svg>
+                The Imperial
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#overview" class="nav-link">Overview</a></li>
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#analytics" class="nav-link">Analytics</a></li>
+            <li><a href="properties.html" class="nav-link">Residences</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+            <a href="login.html" class="btn-geist-secondary d-none d-md-flex" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Login</a>
+            <a href="contact.html" class="btn-geist" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Schedule Tour</a>
+        </div>
+    </nav>
+
+    <!-- 1. Cinematic Swiper Hero (Next.js Aesthetic overlay) -->
+    <header class="hero-swiper-wrapper">
+        <!-- Background Slider -->
+        <div class="swiper background-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Imperial Exterior">
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1600607687931-cecebd802404?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Imperial Interior">
+                </div>
+                <div class="swiper-slide">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Imperial Pool">
+                </div>
+            </div>
+        </div>
+
+        <!-- Frosted Glass Content Overlay -->
+        <div class="hero-glass-container">
+            <div class="hero-content-box" data-aos="zoom-in" data-aos-duration="1000">
+                <span class="geist-badge border-subtle mb-4">
+                    <i class="bi bi-building text-primary me-2"></i> The Imperial Residences
+                </span>
+                <h1 class="display-title">
+                    The Pinnacle of <br><span class="text-gradient">Smart Luxury.</span>
+                </h1>
+                <p class="text-muted fs-5 mt-4 mx-auto" style="max-width: 600px; line-height: 1.8;">
+                    Experience a meticulously managed ecosystem where architectural brilliance meets intelligent, automated living powered by PropManage OS.
+                </p>
+                <div class="d-flex justify-content-center gap-3 mt-5">
+                    <a href="#overview" class="btn-geist py-3 px-4">Explore Building</a>
+                    <a href="properties.html" class="btn-geist-secondary py-3 px-4 bg-white"><i class="bi bi-door-open me-2"></i> View Inventory</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Animated Stats Bar (PRD Sec 3.2) -->
+    <section id="overview" class="building-facts position-relative bg-white z-2">
+        <div class="fact-item" data-aos="fade-up" data-aos-delay="50">
+            <span class="fact-value counter" data-target="12">0</span>
+            <span class="fact-label">Total Buildings</span>
+        </div>
+        <div class="fact-item" data-aos="fade-up" data-aos-delay="100">
+            <span class="fact-value counter" data-target="850">0</span>
+            <span class="fact-label">Total Units</span>
+        </div>
+        <div class="fact-item" data-aos="fade-up" data-aos-delay="150">
+            <span class="fact-value counter" data-target="1200">0</span>
+            <span class="fact-label">Happy Tenants</span>
+        </div>
+        <div class="fact-item" data-aos="fade-up" data-aos-delay="200">
+            <span class="fact-value counter" data-target="15">0</span>
+            <span class="fact-label">Years of Experience</span>
+        </div>
+    </section>
+
+    <!-- 2.5. Why Choose Us (PRD Sec 160) -->
+    <section id="why-us" class="section-padding bg-light border-bottom">
+        <div class="container text-center">
+            <span class="geist-badge mb-3">THE IMPERIAL ADVANTAGE</span>
+            <h2 class="display-6 fw-bold mb-5" style="letter-spacing: -0.04em;">Setting the Standard for Modern Living.</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="p-5 bg-white border rounded-4 h-100 shadow-sm transition-transform hover-translate-y">
+                        <i class="bi bi-shield-lock-fill text-primary fs-1 mb-4"></i>
+                        <h4 class="fw-bold mb-3">Reliability & Security</h4>
+                        <p class="text-muted m-0">Enterprise-grade encryption and 24/7 surveillance ensure your home and data remain impenetrable.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-5 bg-white border rounded-4 h-100 shadow-sm transition-transform hover-translate-y">
+                        <i class="bi bi-graph-up-arrow text-primary fs-1 mb-4"></i>
+                        <h4 class="fw-bold mb-3">Financial Transparency</h4>
+                        <p class="text-muted m-0">Access real-time ledgers, service charge breakdowns, and rental yield histories with zero margin for error.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-5 bg-white border rounded-4 h-100 shadow-sm transition-transform hover-translate-y">
+                        <i class="bi bi-lightning-charge-fill text-primary fs-1 mb-4"></i>
+                        <h4 class="fw-bold mb-3">Tech-First Living</h4>
+                        <p class="text-muted m-0">From IoT climate control to virtual concierge, every interaction is orchestrated for maximum efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2.8. Our Services (PRD Sec 159) -->
+    <section id="services" class="section-padding bg-white">
+        <div class="container text-center">
+            <span class="geist-badge mb-3">CORE COMPETENCIES</span>
+            <h2 class="display-6 fw-bold mb-5" style="letter-spacing: -0.04em;">Full-Lifecycle Property Management.</h2>
+            <div class="row g-4">
+                <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="p-4 border rounded-4 transition-all hover-bg-primary">
+                        <div class="icon-box bg-light-blue shadow-sm mb-3">
+                            <i class="bi bi-building fs-2 text-primary"></i>
+                        </div>
+                        <h6 class="fw-bold">Property Management</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="p-4 border rounded-4 transition-all hover-bg-primary">
+                        <div class="icon-box bg-light-blue shadow-sm mb-3">
+                            <i class="bi bi-tools fs-2 text-primary"></i>
+                        </div>
+                        <h6 class="fw-bold">Maintenance</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="p-4 border rounded-4 transition-all hover-bg-primary">
+                        <div class="icon-box bg-light-blue shadow-sm mb-3">
+                            <i class="bi bi-shield-lock-fill fs-2 text-primary"></i>
+                        </div>
+                        <h6 class="fw-bold">Security</h6>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="p-4 border rounded-4 transition-all hover-bg-primary">
+                        <div class="icon-box bg-light-blue shadow-sm mb-3">
+                            <i class="bi bi-receipt fs-2 text-primary"></i>
+                        </div>
+                        <h6 class="fw-bold">Automated Billing</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Functional Interactive Features (Bento Grid Style) -->
+    <section id="features" class="section-padding position-relative z-2" style="background: var(--accents-1);">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="geist-badge mb-3">INTELLIGENT INFRASTRUCTURE</span>
+                <h2 class="display-5 fw-bold text-primary-navy" style="letter-spacing: -0.05em; color: var(--primary-navy);">Orchestrated by PropManage OS.</h2>
+                <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">A self-healing ecosystem where security, maintenance, and finance converge into a single, seamless interaction layer.</p>
+            </div>
+
+            <div class="bento-card bento-wide" data-aos="zoom-in" style="padding: 0; min-height: 450px;">
+                <div class="feature-tabs-wrapper">
+                    <!-- Nav Tabs -->
+                    <div class="feature-nav p-4 bg-light">
+                        <button class="feature-nav-btn active" data-target="tab-security">
+                            <i class="bi bi-shield-check text-primary"></i> Biometric Security
+                        </button>
+                        <button class="feature-nav-btn" data-target="tab-maintenance">
+                            <i class="bi bi-tools text-warning"></i> Predictive Maintenance
+                        </button>
+                        <button class="feature-nav-btn" data-target="tab-finance">
+                            <i class="bi bi-wallet2 text-success"></i> Automated Ledgers
+                        </button>
+                        <button class="feature-nav-btn" data-target="tab-app">
+                            <i class="bi bi-phone text-dark"></i> Resident App Console
+                        </button>
+                    </div>
+
+                    <!-- Content Panes -->
+                    <div class="feature-content p-4 p-md-5">
+                        
+                        <div id="tab-security" class="feature-pane active w-100">
+                            <div class="row align-items-center">
+                                <div class="col-md-6 pe-md-4">
+                                    <h4 class="fw-bold mb-3">Zero-Friction Access Control</h4>
+                                    <p class="text-muted mb-4">The Imperial utilizes enterprise-grade facial recognition across all lobbies and elevators. Guests are issued temporary QR codes via the resident app, ensuring airtight security without the hassle.</p>
+                                    <ul class="list-unstyled font-mono small text-muted">
+                                        <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> 24/7 CCTV AI Monitoring</li>
+                                        <li class="mb-2"><i class="bi bi-check2 text-primary me-2"></i> Encrypt-layered RFID</li>
+                                        <li><i class="bi bi-check2 text-primary me-2"></i> Automated License Plate Parsing</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6 text-center mt-4 mt-md-0">
+                                    <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-4 shadow-sm" alt="Security Panel">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tab-maintenance" class="feature-pane w-100">
+                            <div class="row align-items-center">
+                                <div class="col-md-6 pe-md-4">
+                                    <h4 class="fw-bold mb-3">Self-Healing Infrastructure</h4>
+                                    <p class="text-muted mb-4">IoT sensors integrated into the HVAC and plumbing systems automatically raise tickets when anomalies are detected, dispatching technicians before residents even notice the issue.</p>
+                                    <a href="login.html" class="btn-geist-secondary btn-sm">View Ticket Dashboard</a>
+                                </div>
+                                <div class="col-md-6 text-center mt-4 mt-md-0">
+                                    <div class="bento-dark p-4 rounded-4 text-start">
+                                        <div class="d-flex justify-content-between border-bottom pb-2 mb-3 border-secondary">
+                                            <span class="font-mono text-white-50">TICKET #4902</span>
+                                            <span class="badge bg-warning text-dark">RESOLVED</span>
+                                        </div>
+                                        <h6 class="text-white">HVAC Pressure Drop (Floor 32)</h6>
+                                        <p class="small text-muted mb-0">Technician dispatched. Issue resolved in 14 minutes.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tab-finance" class="feature-pane w-100">
+                            <div class="row align-items-center">
+                                <div class="col-md-6 pe-md-4">
+                                    <h4 class="fw-bold mb-3">Transparent Financial Overviews</h4>
+                                    <p class="text-muted mb-4">Property owners receive automated monthly ledgers detailing service charges, rental yields, and reserve funds. Invoices are generated dynamically.</p>
+                                </div>
+                                <div class="col-md-6 text-center mt-4 mt-md-0">
+                                    <div class="border rounded-4 bg-white p-4 shadow-sm text-start">
+                                    <h2 class="fw-bold text-primary mb-1">$12,450.00</h2>
+                                    <p class="small text-muted font-mono mb-3">RENTAL YIELD (SEPTEMBER)</p>
+                                    <div class="progress" style="height: 6px; background: var(--light-blue-bg);">
+                                        <div class="progress-bar" role="progressbar" style="width: 100%; background: var(--accent-blue);"></div>
+                                    </div>
+                                        <p class="small text-muted mt-2 mb-0">Funds transferred to linked account.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tab-app" class="feature-pane w-100">
+                            <div class="row align-items-center">
+                                <div class="col-md-6 pe-md-4">
+                                    <h4 class="fw-bold mb-3">The Imperial Mobile App</h4>
+                                    <p class="text-muted mb-4">Book the cinema room, reserve a squash court, pay your utility bills, and authorize guests directly from your pocket. 100% native on iOS and Android.</p>
+                                    <a href="#" class="btn-geist">Download iOS App <i class="bi bi-apple ms-2"></i></a>
+                                </div>
+                                <div class="col-md-6 text-center mt-4 mt-md-0">
+                                    <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-4 shadow-sm" alt="Mobile App">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.5. Everyday Lifestyle & Control (Bento Grid) -->
+    <section id="lifestyle" class="section-padding position-relative z-2 bg-white">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="geist-badge mb-3">LIFE AT THE IMPERIAL</span>
+                <h2 class="display-6 fw-bold text-primary-navy" style="letter-spacing: -0.04em; color: var(--primary-navy);">A Command Center for Your Home.</h2>
+                <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">From smart climate control to booking private chefs, The Imperial brings automated convenience to every aspect of living.</p>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Smart Home & IoT -->
+                <div class="bento-card bento-small" data-aos="fade-up">
+                    <h5 class="fw-bold mb-4"><i class="bi bi-sliders text-primary me-2"></i> IoT Climate & Logic</h5>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted fw-medium">Ambient Lighting</span>
+                        <label class="geist-switch">
+                            <input type="checkbox" checked id="toggleLigths">
+                            <span class="geist-slider"></span>
+                        </label>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted fw-medium">Smart Blinds</span>
+                        <label class="geist-switch">
+                            <input type="checkbox" id="toggleBlinds">
+                            <span class="geist-slider"></span>
+                        </label>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted fw-medium">Central HVAC (22°C)</span>
+                        <label class="geist-switch">
+                            <input type="checkbox" checked id="toggleHvac">
+                            <span class="geist-slider"></span>
+                        </label>
+                    </div>
+                    <div class="mt-4 pt-3 border-top border-subtle">
+                        <p class="small text-muted mb-0 font-mono">Syncs with Imperial App automatically.</p>
+                    </div>
+                </div>
+
+                <!-- Visitor & Access -->
+                <div class="bento-card bento-small" data-aos="fade-up" data-aos-delay="50">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-qr-code-scan text-success me-2"></i> Visitor Access Tracker</h5>
+                    <p class="text-muted small mb-4">Generate 24-hour encrypted QR codes for your guests to bypass lobby security.</p>
+                    <div class="d-flex align-items-center bg-light border p-3 rounded mb-3">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=50x50&data=ImperialGuestPass" alt="QR" class="rounded me-3" style="width: 50px; height: 50px;">
+                        <div>
+                            <p class="mb-0 fw-bold small">Guest Pass: David</p>
+                            <p class="mb-0 text-muted" style="font-size: 0.75rem;">Expires in 12h 45m</p>
+                        </div>
+                    </div>
+                    <button class="btn-geist-secondary w-100 btn-sm">Generate New Pass</button>
+                </div>
+
+                <!-- Live Notice Board -->
+                <div class="bento-card bento-small" data-aos="fade-up" data-aos-delay="100">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-broadcast text-warning me-2"></i> Live Notice Board</h5>
+                    <div class="geist-timeline mt-4">
+                        <div class="timeline-item">
+                            <div class="timeline-marker urgent"></div>
+                            <p class="mb-1 fw-bold small">Elevator Maintenance (B-Wing)</p>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem;">Today, 2:00 PM</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <p class="mb-1 fw-bold small">Quarterly HOA Meeting</p>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem;">Friday, 6:30 PM</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <p class="mb-1 fw-bold small">Pool Cleaning Schedule</p>
+                            <p class="text-muted mb-0" style="font-size: 0.8rem;">Completed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Virtual Concierge Services -->
+                <div class="bento-card bento-large" data-aos="fade-up">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-md-6 pe-lg-4 mb-4 mb-md-0">
+                            <span class="badge border border-secondary text-dark bg-light mb-3">CONCIERGE API</span>
+                            <h4 class="fw-bold mb-3">On-Demand Virtual Concierge</h4>
+                            <p class="text-muted mb-4">Request valet retrieval, trace inbound Amazon packages, or reserve the rooftop BBQ deck—all orchestrated by the cloud, fulfilled by our 24/7 staff.</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="btn-geist">Explore Services</a>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <div class="border rounded p-3 text-center bg-light h-100 transition shadow-sm-hover">
+                                        <i class="bi bi-car-front fs-3 text-dark mb-2"></i>
+                                        <h6 class="fs-6 m-0 mt-1">Valet</h6>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="border rounded p-3 text-center bg-light h-100 transition shadow-sm-hover">
+                                        <i class="bi bi-box-seam fs-3 text-dark mb-2"></i>
+                                        <h6 class="fs-6 m-0 mt-1">Packages</h6>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="border rounded p-3 text-center bg-light h-100 transition shadow-sm-hover">
+                                        <i class="bi bi-ticket-perforated fs-3 text-dark mb-2"></i>
+                                        <h6 class="fs-6 m-0 mt-1">Bookings</h6>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="border rounded p-3 text-center bg-light h-100 transition shadow-sm-hover">
+                                        <i class="bi bi-bucket fs-3 text-dark mb-2"></i>
+                                        <h6 class="fs-6 m-0 mt-1">Cleaning</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Document Vault -->
+                <div class="bento-card bento-small" style="background: var(--primary-navy); color: white;" data-aos="fade-up" data-aos-delay="50">
+                    <h5 class="fw-bold mb-4 text-white"><i class="bi bi-safe2 text-white-50 me-2"></i> Secure Document Vault</h5>
+                    <div class="vault-doc rounded p-3 mb-3 d-flex align-items-center bg-white shadow-sm border-0">
+                        <i class="bi bi-file-earmark-pdf fs-3 text-danger me-3"></i>
+                        <div>
+                            <h6 class="mb-1 text-primary-navy small fw-bold">Signed_Lease_Agreement.pdf</h6>
+                            <p class="text-muted m-0" style="font-size: 0.75rem;">Added 12 Mar 2026</p>
+                        </div>
+                    </div>
+                    <div class="vault-doc rounded p-3 d-flex align-items-center bg-white shadow-sm border-0">
+                        <i class="bi bi-file-earmark-pdf fs-3 text-danger me-3"></i>
+                        <div>
+                            <h6 class="mb-1 text-primary-navy small fw-bold">Home_Insurance_Pol.pdf</h6>
+                            <p class="text-muted m-0" style="font-size: 0.75rem;">Added 21 Jun 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Global Analytics Chart (Bento Grid Minimal) -->
+    <section id="analytics" class="section-padding bg-white position-relative z-2">
+        <div class="container">
+            <div class="bento-grid">
+                <!-- Analytics Chart -->
+                <div class="bento-card bento-large" data-aos="fade-right">
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4">
+                        <div class="mb-3 mb-md-0">
+                            <h4 class="mb-1" style="font-size: 1.2rem;">Property Value Index</h4>
+                            <p class="text-muted small font-mono m-0">Appreciation metrics based on area development</p>
+                        </div>
+                        <span class="badge border bg-white border-subtle text-dark"><i class="bi bi-arrow-up-right text-success me-1"></i> +8.5% YoY</span>
+                    </div>
+                    <div id="investmentChart" style="margin-left: -15px;"></div>
+                </div>
+
+                <!-- Mini Contact Bento -->
+                <div class="bento-card bento-small text-white d-flex flex-column justify-content-center text-center" style="background: var(--primary-navy);" data-aos="fade-left">
+                    <i class="bi bi-envelope-paper text-white-50 mb-3" style="font-size: 2.5rem;"></i>
+                    <h5 class="text-white mb-3">Interested in The Imperial?</h5>
+                    <p class="text-white-50 small mb-4">Viewings are strictly by appointment to respect resident privacy.</p>
+                    <a href="contact.html" class="btn btn-light rounded-pill fw-bold btn-sm py-2 text-primary-navy">Contact Concierge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.5. Sustainability (LEED Platinum) -->
+    <section id="sustainability" class="py-5 text-white position-relative z-2" style="background: var(--primary-navy);">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="geist-badge mb-3" style="background: rgba(43, 123, 232, 0.2); border-color: rgba(255,255,255,0.2); color: white;">ENVIRONMENTAL IMPACT</span>
+                    <h2 class="display-6 fw-bold mb-4">Carbon Negative. <br>Platinum Certified.</h2>
+                    <p class="text-white-50 mb-4" style="line-height: 1.8;">The Imperial is designed to meet LEED Platinum standards, utilizing solar-glass panels on the south facade and a proprietary grey-water filtration system that reduces typical residential waste by 40%.</p>
+                    <div class="d-flex gap-4 font-mono small text-white-50">
+                        <div>
+                            <h3 class="text-success mb-1">-40%</h3>
+                            <p class="mb-0">Water Usage</p>
+                        </div>
+                        <div>
+                            <h3 class="text-success mb-1">100%</h3>
+                            <p class="mb-0">Renewable Energy</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0 text-center" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=600&q=80" alt="Sustainability" class="img-fluid rounded-4 shadow-lg border border-secondary">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Swiper Inventory Base -->
+    <section id="inventory" class="section-padding bg-light border-top position-relative z-2">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5" data-aos="fade-up">
+                <div>
+                    <span class="geist-badge mb-3">CURATED SELECTION</span>
+                    <h2 class="display-6 fw-bold mb-0 text-primary-navy" style="letter-spacing: -0.04em; color: var(--primary-navy);">Available Inventory</h2>
+                </div>
+            </div>
+
+            <div class="swiper swiper-geist" data-aos="fade-up" data-aos-delay="100">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <article class="inventory-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1628612141566-f5af7bbda587?auto=format&fit=crop&w=600&q=80" class="inventory-img" alt="Suite">
+                            <div class="inventory-details">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="fw-bold m-0 text-truncate">Signature Suite</h5>
+                                    <span class="font-mono text-muted small border rounded px-2 py-1 ms-2" style="background:#fafafa;">2450 SQFT</span>
+                                </div>
+                                <p class="text-muted small mb-4 flex-grow-1">A hyper-minimalist open concept floor plan with integrated smart appliances and panoramic views.</p>
+                                <a href="property-detail.html" class="btn-geist w-100 text-decoration-none">Inspect Property</a>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <article class="inventory-card bg-white">
+                            <img src="https://images.unsplash.com/photo-1600607687644-aac4c15cecb1?auto=format&fit=crop&w=600&q=80" class="inventory-img" alt="Duplex">
+                            <div class="inventory-details">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h5 class="fw-bold m-0 text-truncate">Luxury Duplex</h5>
+                                    <span class="font-mono text-muted small border rounded px-2 py-1 ms-2" style="background:#fafafa;">4100 SQFT</span>
+                                </div>
+                                <p class="text-muted small mb-4 flex-grow-1">West-facing double-height ceilings equipped with Imperial Edge heating and private terrace.</p>
+                                <a href="property-detail.html" class="btn-geist w-100 text-decoration-none">Inspect Property</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="swiper-pagination mt-4 position-static"></div>
+            </div>
+            <div class="text-center mt-4 d-md-none">
+                 <a href="properties.html" class="btn-geist-secondary w-100">View All Inventory</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Neighborhood Map -->
+    <section id="neighborhood" class="section-padding bg-white position-relative z-2">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-6 fw-bold" style="letter-spacing: -0.04em;">The Center of Everything.</h2>
+                <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">Located seamlessly in the heart of the business district with prime access to Michelin-starred dining, private schools, and transit links.</p>
+            </div>
+            
+            <div class="map-wrapper shadow-lg" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="map-overlay">
+                    <div class="map-pin" style="background: var(--primary-navy);">
+                        <i class="bi bi-star-fill text-warning"></i> The Imperial
+                    </div>
+                    <div class="map-pin bg-white" style="position: absolute; top: 15%; right: 20%; color: var(--primary-navy); border: 2px solid var(--accent-blue);">
+                        <i class="bi bi-cup-hot text-danger"></i> Artisanal Cafe
+                    </div>
+                    <div class="map-pin bg-white" style="position: absolute; bottom: 25%; left: 30%; color: var(--primary-navy); border: 2px solid var(--accent-blue);">
+                        <i class="bi bi-train-front text-primary"></i> Metro Station
+                    </div>
+                    <div class="map-pin bg-white" style="position: absolute; bottom: 15%; right: 35%; color: var(--primary-navy); border: 2px solid var(--accent-blue);">
+                        <i class="bi bi-shop text-success"></i> Luxury Retail
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Resident Testimonials -->
+    <section id="testimonials" class="section-padding" style="background: var(--accents-1); border-top: 1px solid var(--accents-2);">
+        <div class="container">
+            <h2 class="display-6 fw-bold mb-5 text-center" data-aos="fade-up">What Our Residents Say</h2>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-card shadow-sm-hover transition">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://i.pravatar.cc/150?u=a042581f4e29026024d" class="rounded-circle me-3 border" width="50" height="50" alt="Resident">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Sarah Jenkins</h6>
+                                <p class="text-muted small mb-0 font-mono">Penthouse Suite 42A</p>
+                            </div>
+                        </div>
+                        <p class="text-muted" style="line-height: 1.8;">"The virtual concierge system has completely changed how I manage my schedule. It's flawless. Highly recommend The Imperial."</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card shadow-sm-hover transition">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://i.pravatar.cc/150?u=a042581f4e29026704d" class="rounded-circle me-3 border" width="50" height="50" alt="Resident">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Michael Chen</h6>
+                                <p class="text-muted small mb-0 font-mono">Duplex 38B</p>
+                            </div>
+                        </div>
+                        <p class="text-muted" style="line-height: 1.8;">"I love how I can bypass physical keys and just use my smartphone. The security is unmatched and the tech integration is deeply impressive."</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card shadow-sm-hover transition">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://i.pravatar.cc/150?u=a04258114e29026702d" class="rounded-circle me-3 border" width="50" height="50" alt="Resident">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Elena Rodriguez</h6>
+                                <p class="text-muted small mb-0 font-mono">Signature Suite 12C</p>
+                            </div>
+                        </div>
+                        <p class="text-muted" style="line-height: 1.8;">"Being able to see exactly when the HVAC issues are fixed without leaving my couch is brilliant. PropManage OS saves me so much time."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ Accordion -->
+    <section id="faq" class="section-padding bg-white border-top position-relative z-2">
+        <div class="container">
+            <div class="row w-100 justify-content-center m-0">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="text-center mb-5">
+                        <h2 class="display-6 fw-bold" style="letter-spacing: -0.02em;">Frequently Asked Questions</h2>
+                        <p class="text-muted mt-3 mx-auto" style="max-width: 600px;">Everything you need to know about the property and billing.</p>
+                    </div>
+                    
+                    <div class="accordion accordion-geist" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Are pets allowed in The Imperial?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We are a pet-friendly community. There is a designated pet spa on the 2nd floor, and nearby parks are just a 5-minute walk away. Additional pet deposits may apply.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    How are utility charges calculated?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Utilities are calculated via IoT sub-meters installed in every unit. Your live consumption data and automated invoices are accessible 24/7 through your Resident App.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    What is the process for guest authorization?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    You can instantly issue an encrypted 24-hour QR code utilizing the Resident App. Guests scan this pass at the lobby turnstiles and get direct elevator access bypassing the front desk.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vercel Style Footer -->
+    <footer class="geist-footer position-relative z-2">
+        <div class="container">
+            <div class="row align-items-start">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center mb-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                        </svg>
+                        The Imperial
+                    </a>
+                    <p class="text-muted small pe-lg-5">The enterprise operating system for luxury real estate, empowering admins with data-driven workflows and tenant administration.</p>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="footer-title">Platform</h6>
+                    <a href="#" class="footer-link">Analytics</a>
+                    <a href="#" class="footer-link">Inventory</a>
+                    <a href="#" class="footer-link">Security App</a>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="footer-title">Resources</h6>
+                    <a href="#" class="footer-link">Documentation</a>
+                    <a href="#" class="footer-link">API Reference</a>
+                    <a href="#" class="footer-link">Support Desk</a>
+                </div>
+                <div class="col-lg-4 text-lg-end pt-3 pt-lg-0">
+                    <div class="d-inline-flex align-items-center bg-white border px-3 py-2 rounded-pill shadow-sm">
+                        <span class="spinner-grow spinner-grow-sm text-success me-2" role="status" aria-hidden="true"></span>
+                        <span class="font-mono small text-muted">ALL SYSTEMS OPERATIONAL</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center border-top mt-5 pt-4" style="border-color: var(--accents-2) !important;">
+                <p class="text-muted small mb-0">&copy; 2026 Imperial Inc.</p>
+                <div class="mt-3 mt-md-0 font-mono small d-flex gap-4">
+                    <a href="#" class="text-muted text-decoration-none flex-shrink-0">Privacy</a>
+                    <a href="#" class="text-muted text-decoration-none flex-shrink-0">Terms</a>
+                    <a href="#" class="text-muted text-decoration-none">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Bundles -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

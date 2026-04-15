@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperial OS - Command Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .nav-item-geist {
+            display: flex;
+            align-items: center;
+            padding: 0.8rem 1rem;
+            border-radius: 8px;
+            color: var(--accents-5);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+            margin-bottom: 0.25rem;
+        }
+        .nav-item-geist:hover, .nav-item-geist.active {
+            background: var(--accents-1);
+            color: var(--primary-navy);
+        }
+        .nav-item-geist.active { font-weight: 700; background: rgba(30, 58, 95, 0.05); }
+        .nav-item-geist i { margin-right: 12px; font-size: 1.1rem; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar-geist">
+            <div class="px-3 mb-5">
+                <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                    </svg>
+                    Imperial OS
+                </a>
+            </div>
+
+            <nav class="flex-grow-1">
+                <p class="text-uppercase small fw-bold text-muted px-3 mb-3 opacity-50" style="letter-spacing: 1px;">Management</p>
+                <a href="#" class="nav-item-geist active"><i class="bi bi-grid-1x2-fill"></i> Overview</a>
+                <a href="properties.html" class="nav-item-geist"><i class="bi bi-buildings"></i> Properties</a>
+                <a href="#" class="nav-item-geist"><i class="bi bi-people"></i> Residents</a>
+                <a href="#" class="nav-item-geist"><i class="bi bi-tools"></i> Maintenance <span class="badge bg-danger ms-auto rounded-pill">4</span></a>
+                
+                <p class="text-uppercase small fw-bold text-muted px-3 mt-5 mb-3 opacity-50" style="letter-spacing: 1px;">Financials</p>
+                <a href="#" class="nav-item-geist"><i class="bi bi-wallet2"></i> Ledger</a>
+                <a href="#" class="nav-item-geist"><i class="bi bi-receipt"></i> Invoices</a>
+                <a href="#" class="nav-item-geist"><i class="bi bi-bar-chart-line"></i> Analytics</a>
+            </nav>
+
+            <div class="mt-auto border-top pt-4 px-3">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="rounded-circle bg-primary-navy d-flex align-items-center justify-content-center text-white" style="width: 40px; height: 40px;">JS</div>
+                    <div>
+                        <h6 class="mb-0 fw-bold small">James Sterling</h6>
+                        <p class="mb-0 text-muted extra-small">Super Admin</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content-geist">
+            <!-- Top Header -->
+            <div class="d-flex justify-content-between align-items-center mb-5">
+                <div data-aos="fade-right">
+                    <h2 class="fw-bold mb-1">Good morning, James.</h2>
+                    <p class="text-muted mb-0">System operational. 12 units awaiting financial clearance.</p>
+                </div>
+                <div class="d-flex gap-3" data-aos="fade-left">
+                    <div class="position-relative">
+                        <button class="btn border bg-white rounded-4 p-2 px-3 shadow-sm">
+                            <i class="bi bi-bell text-muted"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 0.6rem;">8</span>
+                        </button>
+                    </div>
+                    <button class="btn btn-geist-secondary rounded-4 px-4 py-2 border shadow-sm">
+                        <i class="bi bi-plus-lg me-2"></i> New Asset
+                    </button>
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="row g-4 mb-5">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="glass-widget h-100">
+                        <p class="text-muted small fw-bold mb-2 uppercase opacity-50">Total Assets</p>
+                        <h3 class="fw-bold mb-0">142 Units</h3>
+                        <p class="text-success small mt-2 mb-0"><i class="bi bi-arrow-up"></i> 12% increase</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-widget h-100">
+                        <p class="text-muted small fw-bold mb-2 uppercase opacity-50">Monthly Rev</p>
+                        <h3 class="fw-bold mb-0">$2.4M</h3>
+                        <p class="text-success small mt-2 mb-0"><i class="bi bi-arrow-up"></i> $124k from prev</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-widget h-100">
+                        <p class="text-muted small fw-bold mb-2 uppercase opacity-50">Active Occupancy</p>
+                        <h3 class="fw-bold mb-0">98.2%</h3>
+                        <div class="progress mt-3" style="height: 6px;">
+                            <div class="progress-bar bg-primary-navy" role="progressbar" style="width: 98%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-widget h-100">
+                        <p class="text-muted small fw-bold mb-2 uppercase opacity-50">Pending Maintenance</p>
+                        <h3 class="fw-bold mb-0">14 Tickets</h3>
+                        <p class="text-danger small mt-2 mb-0">4 High Priority</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics & Recent -->
+            <div class="row g-4">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <div class="glass-widget h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h5 class="fw-bold mb-0">Revenue Overview</h5>
+                            <div class="dropdown">
+                                <button class="btn btn-sm border rounded-pill px-3">Last 6 Months <i class="bi bi-chevron-down ms-1"></i></button>
+                            </div>
+                        </div>
+                        <div id="investmentChart" style="min-height: 350px;"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-widget h-100 d-flex flex-direction-column">
+                        <h5 class="fw-bold mb-4">Live Operations Hub</h5>
+                        <div class="geist-timeline flex-grow-1">
+                            <div class="timeline-item">
+                                <div class="timeline-marker urgent"></div>
+                                <h6 class="mb-1 small fw-bold">Emergency Maintenance</h6>
+                                <p class="mb-0 extra-small text-muted">Apt 4B - Major Leak reported</p>
+                                <span class="extra-small text-danger opacity-75">2 mins ago</span>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <h6 class="mb-1 small fw-bold">New Lease Agreement</h6>
+                                <p class="mb-0 extra-small text-muted">Apt 12C - Digital Signature Verified</p>
+                                <span class="extra-small text-muted">15 mins ago</span>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <h6 class="mb-1 small fw-bold">Payment Processed</h6>
+                                <p class="mb-0 extra-small text-muted">Corporate Suite 01 - $45,000.00</p>
+                                <span class="extra-small text-muted">1 hour ago</span>
+                            </div>
+                        </div>
+                        <button class="btn-geist-secondary w-100 mt-4 py-2 border">View Full Audit Log</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Already handled by main.js, but ensure ApexCharts runs
+            // main.js has initCharts() which targets #investmentChart
+        });
+    </script>
+</body>
+</html>

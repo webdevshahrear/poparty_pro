@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notices & Announcements - The Imperial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header / Navbar -->
+    <!-- Floating Pill Navbar -->
+    <nav class="navbar-geist">
+        <div class="d-flex align-items-center">
+            <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                </svg>
+                The Imperial
+            </a>
+        </div>
+        <ul class="nav-links d-none d-md-flex mb-0">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="properties.html" class="nav-link">Properties</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+            <a href="login.html" class="btn-geist-secondary d-none d-sm-block" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Portal Login</a>
+            <a href="contact.html" class="btn-geist" style="padding: 0.4rem 1rem; font-size: 0.85rem;">Inquiry</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="padding-top: 150px; background: var(--light-blue-bg);">
+        <div class="container position-relative z-1 text-center">
+            <span class="geist-badge mb-3">ANNOUNCEMENTS</span>
+            <h1 class="display-5 fw-bold text-primary-navy mb-3">Live Notice Board</h1>
+            <p class="lead text-muted mx-auto" style="max-width: 600px;">Real-time updates and policy changes dispatched by The Imperial's management organ.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <!-- Notice 1 (Emergency) -->
+                <div class="card border-0 shadow-sm rounded-4 mb-4 overflow-hidden hover-lift" data-aos="fade-up">
+                    <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-danger px-3 py-2 rounded-pill"><i class="bi bi-exclamation-triangle me-1"></i> Emergency</span>
+                            <span class="text-muted small"><i class="bi bi-calendar3 me-1"></i> 14 Mar 2026</span>
+                        </div>
+                        <h4 class="fw-bold mb-0 text-primary-navy">Scheduled Power Outage for Block B</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <p class="text-muted">Please be informed that there will be a scheduled power outage tomorrow from 10:00 AM to 12:00 PM due to critical generator maintenance. The backup generator will also be offline during this period. We apologize for the inconvenience.</p>
+                        <p class="text-muted mb-0 fw-bold">Targeted Buildings: <span class="text-primary-navy fw-normal">Block B, Gulshan Heights</span></p>
+                    </div>
+                </div>
+
+                <!-- Notice 2 (Event) -->
+                <div class="card border-0 shadow-sm rounded-4 mb-4 overflow-hidden hover-lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge bg-success px-3 py-2 rounded-pill"><i class="bi bi-star me-1"></i> Event</span>
+                            <span class="text-muted small"><i class="bi bi-calendar3 me-1"></i> 10 Mar 2026</span>
+                        </div>
+                        <h4 class="fw-bold mb-0 text-primary-navy">Annual General Meeting & Dinner</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <p class="text-muted">The annual general meeting for all property owners will be held on the 25th of March on the rooftop garden. Substantive topics regarding next year's budget and security upgrades will be discussed. Dinner will be served afterwards.</p>
+                        <p class="text-muted mb-0 fw-bold">Targeted Audience: <span class="text-primary-navy fw-normal">Owners & Flat Owners</span></p>
+                    </div>
+                </div>
+
+                <!-- Notice 3 (Policy) -->
+                <div class="card border-0 shadow-sm rounded-4 mb-4 overflow-hidden hover-lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-header bg-white border-bottom-0 pt-4 pb-0 px-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="badge px-3 py-2 rounded-pill" style="background: var(--primary-navy);"><i class="bi bi-file-earmark-text me-1"></i> Policy</span>
+                            <span class="text-muted small"><i class="bi bi-calendar3 me-1"></i> 05 Mar 2026</span>
+                        </div>
+                        <h4 class="fw-bold mb-0 text-primary-navy">Updated Visitor Management Protocol</h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <p class="text-muted">Starting next month, all non-resident visitors must have an auto-generated gate pass from the portal. Direct entry via security desk signing without a pass will no longer be permitted. Managers can pre-approve guests directly from their dashboard.</p>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="text-center mt-5">
+                    <button class="btn btn-outline-primary px-5 py-2 fw-bold">Load More Notices</button>
+                </div>
+
+            </div>
+            
+            <!-- Sidebar -->
+            <div class="col-lg-4 mt-5 mt-lg-0">
+                <div class="card border-0 shadow-sm rounded-4 p-4 position-sticky" style="top: 100px;">
+                    <h5 class="fw-bold mb-4 border-bottom pb-2">Filter Notices</h5>
+                    
+                    <div class="mb-3">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat1" checked>
+                            <label class="form-check-label text-muted" for="cat1">Maintenance (12)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat2" checked>
+                            <label class="form-check-label text-muted" for="cat2">Emergency (4)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat3" checked>
+                            <label class="form-check-label text-muted" for="cat3">Events (8)</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="cat4" checked>
+                            <label class="form-check-label text-muted" for="cat4">Policy Info (3)</label>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary w-100 py-3 fw-bold rounded-pill shadow-sm" style="background: var(--primary-navy); border: none;">Apply Filter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Vercel Style Footer -->
+    <footer class="geist-footer">
+        <div class="container">
+            <div class="row align-items-start">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center mb-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                        </svg>
+                        The Imperial
+                    </a>
+                    <p class="text-muted small pe-lg-5">The enterprise operating system for luxury real estate, empowering admins with data-driven workflows and tenant administration.</p>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="footer-title">Platform</h6>
+                    <a href="#" class="footer-link">Analytics</a>
+                    <a href="properties.html" class="footer-link">Inventory</a>
+                    <a href="#" class="footer-link">Security App</a>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="footer-title">Resources</h6>
+                    <a href="#" class="footer-link">Documentation</a>
+                    <a href="#" class="footer-link">API Reference</a>
+                    <a href="faq.html" class="footer-link">Support Desk</a>
+                </div>
+                <div class="col-lg-4 text-lg-end pt-3 pt-lg-0">
+                    <div class="d-inline-flex align-items-center bg-white border px-3 py-2 rounded-pill shadow-sm">
+                        <span class="spinner-grow spinner-grow-sm text-success me-2" role="status" aria-hidden="true"></span>
+                        <span class="font-mono small text-muted">ALL SYSTEMS OPERATIONAL</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center border-top mt-5 pt-4" style="border-color: var(--accents-2) !important;">
+                <p class="text-muted small mb-0">&copy; 2026 Imperial Inc.</p>
+                <div class="mt-3 mt-md-0 font-mono small d-flex gap-4">
+                    <a href="#" class="text-muted text-decoration-none flex-shrink-0">Privacy</a>
+                    <a href="#" class="text-muted text-decoration-none flex-shrink-0">Terms</a>
+                    <a href="#" class="text-muted text-decoration-none">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

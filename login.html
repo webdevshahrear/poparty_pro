@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperial Portal - Authentication</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+    <div class="auth-split">
+        <!-- Visual Sidebar -->
+        <div class="auth-visual d-none d-lg-flex" data-aos="fade-right">
+            <div class="auth-visual-content">
+                <a href="index.html" class="d-inline-flex align-items-center text-white text-decoration-none mb-5 opacity-75 hover-opacity">
+                    <i class="bi bi-arrow-left me-2"></i> Return to Public Site
+                </a>
+                <div class="mb-4">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#fff"/>
+                    </svg>
+                </div>
+                <h1 class="display-4 fw-bold mb-4 font-cinzel">The Imperial Ledger.</h1>
+                <p class="lead opacity-80 mb-5">Enterprise-grade property management with cinematic intelligence and unified financial operations.</p>
+                
+                <div class="glass-widget p-4 text-white" style="background: rgba(255,255,255,0.1);">
+                    <div class="d-flex align-items-center gap-3 mb-2">
+                        <div class="spinner-grow spinner-grow-sm text-success" role="status"></div>
+                        <span class="font-mono small opacity-75">LIVE MARKET DATA</span>
+                    </div>
+                    <div class="h3 fw-bold mb-0">+14.2% <span class="fs-6 opacity-50 fw-normal">Annual appreciation avg.</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="auth-form-side mx-auto" data-aos="fade-left" data-aos-delay="200">
+            <div class="w-100" style="max-width: 400px;">
+                <div class="mb-5 d-lg-none">
+                     <a href="index.html" class="navbar-brand text-decoration-none d-flex align-items-center">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 8px;">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L2 19.5H22L12 2Z" fill="#1E3A5F"/>
+                        </svg>
+                        The Imperial
+                    </a>
+                </div>
+
+                <h2 class="fw-bold mb-2">Access Portal</h2>
+                <p class="text-muted mb-4 pb-2">Enter your credentials to manage your estate assets.</p>
+
+                <!-- Role Switcher -->
+                <div class="auth-role-tabs mb-4">
+                    <button class="role-tab-btn active" onclick="setRole(this, 'tenant')">Resident</button>
+                    <button class="role-tab-btn" onclick="setRole(this, 'owner')">Owner</button>
+                    <button class="role-tab-btn" onclick="setRole(this, 'admin')">Admin</button>
+                </div>
+
+                <form id="loginForm">
+                    <div class="geist-input-group">
+                        <label>Identity / Email</label>
+                        <input type="email" class="geist-input" placeholder="name@company.com" required>
+                    </div>
+                    
+                    <div class="geist-input-group">
+                        <div class="d-flex justify-content-between align-items-center">
+                             <label>Secure Key / Password</label>
+                             <a href="#" class="text-muted small text-decoration-none hover-accent mb-2">Forgot Key?</a>
+                        </div>
+                        <input type="password" class="geist-input" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                        <label class="form-check-label text-muted small" for="rememberMe">
+                            Stay authenticated for 30 days
+                        </label>
+                    </div>
+
+                    <button type="button" class="btn-geist w-100 py-3 mb-4 d-flex justify-content-center align-items-center gap-2" onclick="handleLogin()">
+                        Initialize Access <i class="bi bi-shield-lock"></i>
+                    </button>
+
+                    <p class="text-center text-muted small">
+                        New to the ecosystem? <a href="#" class="text-primary-navy fw-bold text-decoration-none" data-bs-toggle="modal" data-bs-target="#registerModal">Request Credentials</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 shadow-lg">
+                <div class="modal-body p-5">
+                    <h3 class="fw-bold mb-3">Onboarding Request</h3>
+                    <p class="text-muted mb-4 small">Submit your residency details for administrative verification. Credentials will be issued following unit confirmation.</p>
+                    
+                    <form>
+                        <div class="geist-input-group">
+                            <label>Full Legal Name</label>
+                            <input type="text" class="geist-input" placeholder="John Doe">
+                        </div>
+                        <div class="geist-input-group">
+                            <label>Assigned Unit Number</label>
+                            <input type="text" class="geist-input" placeholder="Suite 405, Tower A">
+                        </div>
+                        <div class="geist-input-group">
+                            <label>Registered Phone</label>
+                            <input type="tel" class="geist-input" placeholder="+880 1xxx xxxxxx">
+                        </div>
+                        <button type="submit" class="btn-geist w-100 py-3">Submit Verification Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({ duration: 800, once: true });
+        });
+
+        function setRole(btn, role) {
+            document.querySelectorAll('.role-tab-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        function handleLogin() {
+            // High-end cinematic redirect feel
+            const btn = document.querySelector('.btn-geist');
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Verifying Identity...';
+            setTimeout(() => {
+                window.location.href = 'dashboard.html';
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
